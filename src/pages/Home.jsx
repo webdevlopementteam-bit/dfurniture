@@ -15,7 +15,6 @@ import slider2 from "../assets/home/slider2.jpg";
 import slider3 from "../assets/home/slider3.jpg";
 import slider4 from "../assets/home/slider4.jpg";
 import kitchen from "../assets/home/kitchen.webp";
-import bedroom from "../assets/home/bedroom.webp";
 import living from "../assets/home/livingroom.webp";
 import wardrobe from "../assets/home/wardrobe.webp";
 import about from "../assets/home/about.webp";
@@ -41,7 +40,7 @@ import t5 from "../assets/home/t5.png";
 import t6 from "../assets/home/t6.png";
 import shape from "../assets/home/testimonial-shape.png";
 import { Link } from "react-router-dom";
-import { ArrowRight, CircleDot, Quote, QuoteIcon } from "lucide-react";
+import { ArrowRight, CircleDot, MapPin, Quote, QuoteIcon } from "lucide-react";
 import { FaAngleRight, FaQuoteRight } from "react-icons/fa6";
 import { BiCaretRight } from "react-icons/bi";
 import { useState } from "react";
@@ -72,34 +71,24 @@ const stats = [
   },
 ];
 
-const category = [
+const serviceAreas = [
   {
-    image: kitchen,
-    title: "Interior Design Company in Gurgaon",
-    description:
-      "Experience the perfect blend of style and functionality with our modular kitchen solutions",
-    link: "/modular-kitchen",
-  },
-  {
-    image: bedroom,
-    title: "Best Interior Designers in India",
-    description:
-      "Transform your bedroom into a tranquil retreat with our exquisite furniture collection.",
-    link: "/architectural-master-bedroom-interiors-in-delhi",
-  },
-  {
-    image: living,
-    title: "Luxury Home Interior Designers Gurgaon",
-    description:
-      "Create a warm and inviting atmosphere in your living room with our sophisticated furniture.",
-    link: "/living-room",
-  },
-  {
+    city: "Gurgaon",
     image: wardrobe,
-    title: "Residential Interior Designers Gurgaon",
-    description:
-      "It's always good to change and keep things fresh, whether it's a hairstyle or wardrobe.",
-    link: "/wardrobe",
+    description: "Custom wardrobes and storage designed for homes across Gurgaon.",
+    link: "https://www.dfurniture.in/custom-wardrobe-designer-in-gurgaon/",
+  },
+  {
+    city: "Noida",
+    image: kitchen,
+    description: "Modular kitchens designed around the way you cook and live in Noida.",
+    link: "https://www.dfurniture.in/modular-kitchen-interiors-in-noida/",
+  },
+  {
+    city: "Mumbai",
+    image: living,
+    description: "Custom furniture and interiors designed to make the most of your Mumbai home.",
+    link: "https://dfurniture.in/modular-kitchen-manufacturers-in-mumbai",
   },
 ];
 
@@ -221,8 +210,8 @@ const Home = () => {
   return (
     <>
       <SEO
-        title="Best Home Interior Designing Company India | Gurgaon"
-        description="Looking for the Best Home Interior Designing Company India? DFurniture is also the Best Interior Designer Company in Gurgaon for elegant homes."
+        title="Home Interior Designers in Delhi NCR | Dfurniture"
+        description="Dfurniture: 15+ years of home interior design in Delhi NCR. Modular kitchens, wardrobes, bedrooms & more. Free site visit & 3D design. Book now."
         keywords="Best Home Interior Designing Company India, Best Interior Designer Company in Gurgaon, Home Interior Designers in Gurgaon, Interior Design Company in Gurgaon, Best Interior Designers in India, Luxury Home Interior Designers Gurgaon, Residential Interior Designers Gurgaon, Interior Design Company India, Home Interior Design Services Gurgaon"
         url="https://www.dfurniture.in/"
       />
@@ -329,32 +318,36 @@ const Home = () => {
         </div>
       </section>
 
-      {/* category */}
-      <section className="py-5 px-4 sm:px-10 md:px-16 lg:px-28">
-        <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-7 items-center justify-center">
-          {category.map((cat, id) => (
-            <div
-              key={id}
-              className="rounded-lg overflow-hidden flex flex-col items-center justify-center shadow-[0px_0px_8px] shadow-[#00000012] transition-all duration-300 hover:-translate-y-3"
-            >
-              <Link to={cat.link}>
-                <div className="h-56">
-                  <img
-                    src={cat.image}
-                    alt={cat.title}
-                    className="w-full h-full object-cover"
-                  />
+      <section aria-labelledby="service-areas-heading" className="bg-[#fdfbf8] px-4 py-12 sm:px-10 md:px-16 lg:px-28">
+        <div className="mx-auto max-w-7xl">
+          <div className="mb-8 text-center">
+            <p className="font-bold text-[#8a570e]">Our Service Areas</p>
+            <h2 id="service-areas-heading" className="mt-2 text-3xl font-extrabold text-heading sm:text-4xl">
+              Interior Design Services in <span className="text-[#8a570e]">Delhi NCR &amp; Mumbai</span>
+            </h2>
+          </div>
+
+          <div className="grid gap-6 md:grid-cols-3">
+            {serviceAreas.map(({ city, image, description, link }) => (
+              <article key={city} className="flex h-full flex-col overflow-hidden rounded-2xl bg-white shadow-md">
+                <img src={image} alt="" loading="lazy" className="aspect-[3/2] w-full object-cover" />
+                <div className="flex flex-1 flex-col items-center px-5 py-6 text-center">
+                  <h3 className="flex items-start justify-center gap-2 text-xl font-extrabold text-heading">
+                    <MapPin aria-hidden="true" className="mt-0.5 h-5 w-5 shrink-0 text-[#8a570e]" />
+                    <span>Interior Design Company in <span className="text-[#8a570e]">{city}</span></span>
+                  </h3>
+                  <p className="mb-5 mt-3 text-[#3F4245]">{description}</p>
+                  <Link
+                    to={link}
+                    className="mt-auto inline-flex items-center gap-2 rounded-full border border-[#8a570e] px-5 py-2.5 font-bold text-heading transition-colors hover:bg-[#8a570e] hover:text-white focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#8a570e]"
+                  >
+                    Explore {city}
+                    <ArrowRight aria-hidden="true" className="h-4 w-4" />
+                  </Link>
                 </div>
-                <div className="pb-8 px-5 flex flex-col items-center justify-center text-center">
-                  <h2 className="text-[#5C3A7E] font-bold text-[22px] mt-5">
-                    {cat.title}
-                  </h2>
-                  <p className="mt-3 text-[#3F4245]">{cat.description}</p>
-                  <ArrowRight className="mt-6" />
-                </div>
-              </Link>
-            </div>
-          ))}
+              </article>
+            ))}
+          </div>
         </div>
       </section>
 

@@ -103,7 +103,7 @@ const ModularKitchen = () => {
     <>
       <SEO
         title="Modular Kitchen Manufacturer in Delhi | Dfurniture"
-        description="Dfurniture is a trusted Modular Kitchen Manufacturer in Delhi with 15+ years of experience. Get custom modular kitchen interiors in Delhi NCR. Free 3D design."
+        description="Factory-direct modular kitchen manufacturer in Delhi. L-shaped, U-shaped, parallel & island kitchens. Free site visit & 3D design. Get a quote."
         keywords="Modular Kitchen Manufacturer in Delhi, Modular Kitchen Interiors in Delhi"
         url="https://www.dfurniture.in/modular-kitchen/"
       />

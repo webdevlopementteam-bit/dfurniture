@@ -12,8 +12,8 @@ const Wardrobe = () => {
   return (
     <>
       <SEO
-        title="Custom Modular Wardrobe Solutions in Delhi"
-        description="Discover smart wardrobe interior design ideas in Delhi. Get fully customised modular wardrobes with maximum storage, elegant design, and space optimisation tailored to your needs."
+        title="Modular Wardrobe Manufacturer in Delhi | Dfurniture"
+        description="Custom modular wardrobes in Delhi – swing, sliding & walk-in designs. Factory-made, space-saving storage. Free site visit & 3D design."
         url="https://www.dfurniture.in/wardrobe/"
       />
 
@@ -54,8 +54,7 @@ const Wardrobe = () => {
       {/* design catalogue */}
       <section className="px-4 sm:px-10 lg:px-20 text-center">
         <h1 className="text-heading mt-3 font-extrabold text-[24px] sm:text-[32px] lg:text-[45px] leading-tight">
-          Wardrobe Interior Design Ideas in Delhi | Custom Modular Wardrobe
-          Solutions
+          Modular Wardrobe Designs in Delhi – Custom Swing, Sliding & Walk-in
         </h1>
         <p className="text-black/80 mt-5 text-sm sm:text-base">
           Modern wardrobe interior design in Delhi is all about maximizing

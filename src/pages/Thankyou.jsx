@@ -1,8 +1,15 @@
 import { CheckCircle, Phone, Home, ArrowRight } from "lucide-react";
+import SEO from "../components/SEO";
 
 export default function ThankYou() {
   return (
     <section className="min-h-screen bg-gradient-to-br from-gray-50 via-white to-gray-100 flex items-center justify-center px-6 py-16">
+      <SEO
+        title="Thank You | Dfurniture"
+        description="Thank you for contacting Dfurniture."
+        url="https://www.dfurniture.in/thank-you"
+        noindex
+      />
       <div className="w-full max-w-4xl rounded-3xl bg-white shadow-2xl border border-gray-200 overflow-hidden">
         <div className="h-2 bg-gradient-to-r from-[#8B5E3C] via-[#B08968] to-[#D4A373]" />
 

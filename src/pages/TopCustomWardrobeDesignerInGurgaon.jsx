@@ -15,7 +15,7 @@ const TopCustomWardrobeDesignerInGurgaon = () => {
         title="Top Custom Wardrobe Designer in Gurgaon | Dfurniture Luxury Interiors"
         description="DFurniture is a top custom wardrobe designer in Gurgaon offering luxury modular wardrobes, smart storage solutions, and premium modern interior designs"
         keywords="Top Custom Wardrobe Designer in Gurgaon, Custom Wardrobe Designer in Gurgaon, Best Custom Wardrobe Designer in Gurgaon, Luxury Modular Wardrobe Designer in Gurgaon, Wardrobe Designer in Gurgaon, Modular Wardrobe Designer in Gurgaon, Designer Wardrobes in Gurgaon"
-        url="https://www.dfurniture.in/ward-robe/top-custom-wardrobe-designer-in-gurgaon/"
+        url="https://www.dfurniture.in/top-custom-wardrobe-designer-in-gurgaon"
       />
       {/* banner */}
       <section

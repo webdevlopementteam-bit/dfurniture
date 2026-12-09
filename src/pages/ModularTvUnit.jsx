@@ -12,8 +12,8 @@ const ModularTvUnit = () => {
   return (
     <>
       <SEO
-        title="Custom TV Cabinet Designer in India | Premium Modular TV Unit"
-        description="Design your living space with expert custom TV cabinet designers in India offering premium modular TV units and entertainment wall solutions. Get stylish, space-saving, and fully customised TV unit designs tailored to your home interiors, storage needs, and modern lifestyle."
+        title="Modular TV Unit Designs & Manufacturer in Delhi | Dfurniture"
+        description="Custom modular TV unit designs in Delhi NCR – wall-mounted, floating & full-wall entertainment units. Factory-made. Get a free quote."
         keywords="Custom TV Cabinet Designer in India"
         url="https://www.dfurniture.in/modular-tv-unit/"
       />
@@ -55,7 +55,7 @@ const ModularTvUnit = () => {
       {/* design catalogue */}
       <section className="px-4 sm:px-10 lg:px-20 text-center">
         <h1 className="text-heading mt-3 font-extrabold text-[24px] sm:text-[32px] lg:text-[40px] leading-tight">
-          Modular TV Unit Design Ideas | Custom TV Cabinet Designs in India
+          Modular TV Unit Design – Custom TV Cabinets in Delhi
         </h1>
         <p className="text-black/80 mt-5 text-sm sm:text-base">
           Explore modern <strong>modular TV unit design ideas</strong> crafted

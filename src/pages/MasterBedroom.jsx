@@ -21,8 +21,8 @@ const MasterBedroom = () => {
   return (
     <>
     <SEO
-        title="Architectural Master Bedroom Interiors in Delhi I Design Solutions"
-        description="Transform your bedroom with Dfurniture’s Architectural master bedroom interiors in Delhi. Elegant design, customized furniture & expert interiors. Get started today."
+        title="Master Bedroom Interior Designers in Delhi | Dfurniture"
+        description="Custom master bedroom interiors in Delhi – modern, contemporary & luxury designs with wardrobes and bed units. Free 3D design. Book consultation."
         url="https://www.dfurniture.in/architectural-master-bedroom-interiors-in-delhi/"
       />
       {/* banner */}

@@ -12,8 +12,8 @@ const Bathroom = () => {
   return (
     <>
       <SEO
-        title="Bathroom Interior Design Ideas | Modern & Luxury Bathrooms"
-        description="Explore modern bathroom interior design ideas for small, luxury & contemporary spaces. Smart layouts, space-saving solutions & stylish bathroom upgrades."
+        title="Bathroom Interior Designers in Delhi | Dfurniture"
+        description="Modern, luxury & small bathroom interior design in Delhi NCR. Smart layouts, premium fittings & storage. Free consultation."
         url="https://www.dfurniture.in/bathroom/ "
       />
 
@@ -54,7 +54,7 @@ const Bathroom = () => {
       {/* design catalogue */}
       <section className="px-4 sm:px-10 lg:px-20 text-center">
         <h1 className="text-heading mt-3 font-extrabold text-[28px] sm:text-[36px] lg:text-[45px] leading-tight">
-         Modern Bathroom Interior Design Ideas for Luxury Spaces
+         Bathroom Interior Design in Delhi – Modern & Small Bathroom Ideas
         </h1>
         <p className="text-black/80 mt-5 text-sm sm:text-base">
           Your living room is more than just a space – it is the centre of your

@@ -104,8 +104,8 @@ const PoojaRoom = () => {
   return (
     <>
       <SEO
-        title="Pooja Room Interior Design Ideas for Indian Homes | D Furniture"
-        description="Looking for pooja room interior design ideas? Explore 6 simple, modern and Vastu-friendly designs for small and big homes. Get expert help in Delhi NCR."
+        title="Pooja Room Designers in Delhi NCR | Mandir Designs | Dfurniture"
+        description="Custom pooja room & mandir designs in Delhi NCR – wall-mounted, floor-mounted, Vastu-friendly. Factory-made. Free consultation."
         keywords="pooja room interior design ideas, Pooja room interior designing company in Delhi NCR"
         url="https://www.dfurniture.in/pooja-room"
       />
@@ -147,8 +147,7 @@ const PoojaRoom = () => {
       {/* intro */}
       <section className="px-4 sm:px-10 lg:px-20 text-center">
         <h1 className="text-primary mt-3 font-extrabold text-[28px] sm:text-[36px] lg:text-[45px] leading-tight">
-          Pooja Room Interior Design Ideas: 6 Simple and Beautiful Ways to
-          Create a Peaceful Prayer Space
+          Pooja Room Interior Design Ideas & Designers in Delhi NCR
         </h1>
         <p className="text-black/80 mt-5 text-left">
           The pooja room is the most peaceful corner of every Indian home. It

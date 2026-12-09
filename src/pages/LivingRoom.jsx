@@ -21,8 +21,8 @@ const LivingRoom = () => {
   return (
     <>
       <SEO
-        title="Premium Furniture Solutions for Contemporary Residential & Commercial Interiors"
-        description=" Dfurniture delivers premium-quality furniture solutions designed for modern residential and commercial interiors. Our collections combine refined aesthetics, functional design, and durable craftsmanship to create sophisticated living and working environments. "
+        title="Living Room Interior Designers in Delhi | Dfurniture"
+        description="Modern, classic & contemporary living room interior design in Delhi NCR. Custom furniture, TV units & false ceilings. Free 3D design."
         keywords="Living Room Interior Designs, Premium Living Room Interior Designs"
         url="https://www.dfurniture.in/living-room/"
       />
@@ -64,7 +64,7 @@ const LivingRoom = () => {
       {/* design catalogue heading */}
       <section className="px-4 sm:px-10 lg:px-20 text-center">
         <h1 className="text-heading mt-3 font-extrabold text-[28px] sm:text-[36px] lg:text-[45px] leading-tight">
-          Living Room Interior Designs That Redefine Modern Living
+          Living Room Interior Design in Delhi NCR – Modern & Classic
         </h1>
         <p className="text-black/80 mt-5">
           Your living room is more than just a space – it is the centre of your

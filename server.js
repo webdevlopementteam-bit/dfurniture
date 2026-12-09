@@ -69,15 +69,11 @@ app.use(async (req, res) => {
       render = (await import("./dist/server/entry-server.js")).render;
     }
 
-    const { appHtml, helmetContext } = render(url);
-    const { helmet } = helmetContext;
-    const headTags = helmet
-      ? helmet.title.toString() + helmet.meta.toString() + helmet.link.toString()
-      : "";
+    const { appHtml, headTags } = render(url);
 
     const html = template
-      .replace("<!--ssr-head-->", headTags)
-      .replace("<!--ssr-outlet-->", appHtml);
+      .replace("<!--ssr-head-->", () => headTags)
+      .replace("<!--ssr-outlet-->", () => appHtml);
 
     res.status(200).set({ "Content-Type": "text/html" }).end(html);
   } catch (err) {

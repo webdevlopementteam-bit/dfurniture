@@ -1,3 +1,4 @@
+import SEO from "../components/SEO";
 import { Link } from "react-router-dom";
 import banner from "../assets/kids-bedroom/banner.webp";
 import kids1 from "../assets/kids-bedroom/kids1.avif";
@@ -10,6 +11,11 @@ import kids6 from "../assets/kids-bedroom/kids6.avif";
 const KidsBedroom = () => {
   return (
     <>
+      <SEO
+        title="Kids Bedroom Interior Designers in Delhi | Dfurniture"
+        description="Custom kids bedroom interiors in Delhi NCR – safe, colourful & space-saving rooms with storage beds & wardrobes. Free 3D design."
+        url="https://www.dfurniture.in/kids-bedroom-designer-company"
+      />
       {/* banner */}
       <section
         className="flex flex-col items-center justify-center h-[250px] sm:h-[350px] md:h-[450px] text-center relative"
@@ -47,8 +53,7 @@ const KidsBedroom = () => {
       {/* design catalogue */}
       <section className="px-4 sm:px-10 lg:px-20 text-center">
         <h1 className="text-heading mt-3 font-extrabold text-[24px] sm:text-[32px] lg:text-[40px] leading-tight">
-          Best Kids Bedroom Designer Company in Delhi | Custom Kids Room
-          Interior Designers
+          Kids Bedroom Interior Designers in Delhi – Custom Kids Room Design
         </h1>
         <p className="text-black/80 mt-5 text-sm sm:text-base">
           Dfurniture is a top-rated{" "}

@@ -5,17 +5,26 @@ import { HelmetProvider } from "react-helmet-async";
 import App from "./App.jsx";
 
 export function render(url) {
-  const helmetContext = {};
-
-  const appHtml = renderToString(
-    <StrictMode>
-      <HelmetProvider context={helmetContext}>
-        <StaticRouter location={url}>
-          <App />
-        </StaticRouter>
-      </HelmetProvider>
-    </StrictMode>,
+  // Give React a document head so it can hoist metadata and resource hints.
+  const documentHtml = renderToString(
+    <html>
+      <head />
+      <body>
+        <StrictMode>
+          <HelmetProvider>
+            <StaticRouter location={url}>
+              <App />
+            </StaticRouter>
+          </HelmetProvider>
+        </StrictMode>
+      </body>
+    </html>,
   );
 
-  return { appHtml, helmetContext };
+  const headEnd = documentHtml.indexOf("</head>");
+  const bodyStart = documentHtml.indexOf("<body>", headEnd);
+  return {
+    headTags: documentHtml.slice(documentHtml.indexOf("<head>") + "<head>".length, headEnd),
+    appHtml: documentHtml.slice(bodyStart + "<body>".length, -"</body></html>".length),
+  };
 }

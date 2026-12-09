@@ -2,6 +2,7 @@
 
 import React from "react";
 import { Link } from "react-router-dom";
+import SEO from "../components/SEO";
 
 const sections = [
   {
@@ -162,6 +163,11 @@ const sections = [
 const Sitemap = () => {
   return (
     <div className="bg-[#f8f8f8] min-h-screen py-16 px-4 md:px-8">
+      <SEO
+        title="Website Sitemap | Dfurniture"
+        description="Explore Dfurniture’s interior design services, city pages and articles."
+        url="https://www.dfurniture.in/sitemap"
+      />
       <div className="max-w-7xl mx-auto">
         {/* Heading */}
         <div className="text-center mb-14">

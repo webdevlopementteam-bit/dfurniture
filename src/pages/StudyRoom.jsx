@@ -15,7 +15,7 @@ const StudyRoom = () => {
         title="Study Room Interior Designer in Delhi | Custom Design  "
         description="Hire DFurniture for study room interior designer in Delhi. We create custom, space-saving study rooms with smart storage, ergonomic layouts & modern style."
         keywords="Study Room Interior Designer, Study Room Interior Designer in Delhi"
-        url="https://www.dfurniture.in/study-room-interior-designer-in-delhi/"
+        url="https://www.dfurniture.in/study-room-interior-designer"
       />
 
       {/* banner */}

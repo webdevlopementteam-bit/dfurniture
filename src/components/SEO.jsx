@@ -1,6 +1,9 @@
 import { Helmet } from "react-helmet-async";
 
 function SEO({ title, description, keywords, url, noindex = false }) {
+  const canonicalUrl = url?.trim().replace(/\/+$/, "");
+  const href = canonicalUrl === "https://www.dfurniture.in" ? `${canonicalUrl}/` : canonicalUrl;
+
   return (
     <Helmet>
       <title>{title}</title>
@@ -9,12 +12,12 @@ function SEO({ title, description, keywords, url, noindex = false }) {
       <meta name="robots" content={noindex ? "noindex, nofollow" : "index, follow"} />
 
       {/* Canonical URL */}
-      {url && <link rel="canonical" href={url.trim()} />}
+      {href && <link rel="canonical" href={href} />}
 
       {/* Open Graph */}
       <meta property="og:title" content={title} />
       <meta property="og:description" content={description} />
-      {url && <meta property="og:url" content={url.trim()} />}
+      {href && <meta property="og:url" content={href} />}
       <meta property="og:type" content="website" />
       <meta property="og:site_name" content="Dfurniture" />
       <meta property="og:image" content="https://www.dfurniture.in/og-image.jpg" />
