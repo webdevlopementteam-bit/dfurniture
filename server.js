@@ -13,7 +13,34 @@ const base = process.env.BASE || "/";
 
 const app = express();
 
+const CANONICAL_HOST = "www.dfurniture.in";
+const BARE_HOST = "dfurniture.in";
+
+app.set("trust proxy", true);
 app.disable("x-powered-by");
+
+app.use((req, res, next) => {
+  const forwardedHost = req.get("x-forwarded-host");
+  const rawHost = (forwardedHost || req.get("host") || "")
+    .split(",")[0]
+    .trim()
+    .toLowerCase();
+  const hostname = rawHost.replace(/:\d+$/, "");
+  const proto = (req.get("x-forwarded-proto") || req.protocol || "https")
+    .split(",")[0]
+    .trim()
+    .toLowerCase();
+
+  if (hostname === BARE_HOST) {
+    return res.redirect(301, `https://${CANONICAL_HOST}${req.originalUrl}`);
+  }
+
+  if (hostname === CANONICAL_HOST && proto !== "https" && isProduction) {
+    return res.redirect(301, `https://${CANONICAL_HOST}${req.originalUrl}`);
+  }
+
+  next();
+});
 
 app.use(
   helmet({

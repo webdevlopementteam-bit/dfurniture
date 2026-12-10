@@ -78,7 +78,7 @@ const ModularKitchenManufacturerInDelhi = () => {
         </p>
         <p className="text-black/80 mt-5">
           Whether you live in a compact apartment or a spacious residence, our{" "}
-          <a href=" https://www.dfurniture.in/modular-kitchen/" target="_blank">
+          <a href="https://www.dfurniture.in/modular-kitchen/" target="_blank">
             <strong className="text-primary">Custom Modular Kitchens</strong>
           </a>{" "}
           are meticulously designed to optimize space, enhance usability, and

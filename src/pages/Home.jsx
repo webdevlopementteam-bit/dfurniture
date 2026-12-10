@@ -88,7 +88,7 @@ const serviceAreas = [
     city: "Mumbai",
     image: living,
     description: "Custom furniture and interiors designed to make the most of your Mumbai home.",
-    link: "https://dfurniture.in/modular-kitchen-manufacturers-in-mumbai",
+    link: "https://www.dfurniture.in/modular-kitchen-manufacturers-in-mumbai",
   },
 ];
 

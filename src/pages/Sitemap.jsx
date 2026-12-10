@@ -141,6 +141,10 @@ const sections = [
         path: "/blog/top-home-furniture-manufacturer-in-india",
       },
       {
+        name: "Modular Kitchen Interiors In Delhi",
+        path: "/blog/modular-kitchen-interiors-in-delhi",
+      },
+      {
         name: "Modular Kitchen Manufacturer In Delhi",
         path: "/blog/modular-kitchen-manufacturer-in-delhi",
       },

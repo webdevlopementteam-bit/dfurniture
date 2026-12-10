@@ -1,8 +1,16 @@
 import { Helmet } from "react-helmet-async";
 
+function normalizeCanonicalUrl(rawUrl) {
+  if (!rawUrl) return "";
+  const normalized = rawUrl
+    .trim()
+    .replace(/^https?:\/\/(?:www\.)?dfurniture\.in/i, "https://www.dfurniture.in")
+    .replace(/\/+$/, "");
+  return normalized === "https://www.dfurniture.in" ? `${normalized}/` : normalized;
+}
+
 function SEO({ title, description, keywords, url, noindex = false }) {
-  const canonicalUrl = url?.trim().replace(/\/+$/, "");
-  const href = canonicalUrl === "https://www.dfurniture.in" ? `${canonicalUrl}/` : canonicalUrl;
+  const href = normalizeCanonicalUrl(url);
 
   return (
     <Helmet>

@@ -3,15 +3,17 @@
   xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
 >
   <url>
-  <loc>https://www.dfurniture.in/</loc>
-  <priority>1.0</priority>
-  <changefreq>weekly</changefreq>
-</url>
+    <loc>https://www.dfurniture.in/</loc>
+    <priority>1.0</priority>
+    <changefreq>weekly</changefreq>
+  </url>
   <url><loc>https://www.dfurniture.in/about-us</loc><priority>0.8</priority></url>
   <url><loc>https://www.dfurniture.in/contact-us</loc><priority>0.8</priority></url>
   <url><loc>https://www.dfurniture.in/modular-kitchen</loc><priority>0.9</priority></url>
   <url><loc>https://www.dfurniture.in/modular-kitchen-manufacturer-in-delhi</loc><priority>0.9</priority></url>
   <url><loc>https://www.dfurniture.in/premium-modular-kitchen-interiors-in-delhi</loc><priority>0.9</priority></url>
+  <url><loc>https://www.dfurniture.in/modular-kitchen-interiors-in-noida</loc><priority>0.9</priority></url>
+  <url><loc>https://www.dfurniture.in/modular-kitchen-manufacturers-in-mumbai</loc><priority>0.9</priority></url>
   <url><loc>https://www.dfurniture.in/wardrobe</loc><priority>0.9</priority></url>
   <url><loc>https://www.dfurniture.in/custom-wardrobe-designers-in-delhi</loc><priority>0.9</priority></url>
   <url><loc>https://www.dfurniture.in/custom-wardrobe-designer-in-gurgaon</loc><priority>0.9</priority></url>
@@ -26,7 +28,15 @@
   <url><loc>https://www.dfurniture.in/modular-tv-unit</loc><priority>0.8</priority></url>
   <url><loc>https://www.dfurniture.in/pooja-room</loc><priority>0.8</priority></url>
   <url><loc>https://www.dfurniture.in/pooja-room-interior-designer-in-delhi</loc><priority>0.9</priority></url>
+  <url><loc>https://www.dfurniture.in/home-furniture-manufacturer-in-delhi</loc><priority>0.9</priority></url>
+  <url><loc>https://www.dfurniture.in/home-furniture-manufacturer-in-mumbai</loc><priority>0.9</priority></url>
   <url><loc>https://www.dfurniture.in/blog</loc><priority>0.8</priority></url>
+  <url><loc>https://www.dfurniture.in/blog/top-modular-kitchen-interiors-in-noida-for-modern-elegant-homes</loc><priority>0.8</priority></url>
+  <url><loc>https://www.dfurniture.in/blog/top-home-furniture-manufacturer-in-delhi</loc><priority>0.8</priority></url>
+  <url><loc>https://www.dfurniture.in/blog/modular-kitchen-manufacturer-in-delhi-noida</loc><priority>0.8</priority></url>
+  <url><loc>https://www.dfurniture.in/blog/best-home-furniture-manufacturer-in-delhi-mumbai</loc><priority>0.8</priority></url>
+  <url><loc>https://www.dfurniture.in/blog/top-home-furniture-manufacturer-in-india</loc><priority>0.8</priority></url>
+  <url><loc>https://www.dfurniture.in/blog/modular-kitchen-interiors-in-delhi</loc><priority>0.8</priority></url>
   <url><loc>https://www.dfurniture.in/blog/modular-kitchen-manufacturer-in-delhi</loc><priority>0.8</priority></url>
   <url><loc>https://www.dfurniture.in/blog/custom-wardrobe-designer-in-delhi</loc><priority>0.8</priority></url>
   <url><loc>https://www.dfurniture.in/blog/home-interior-designing-company-in-india</loc><priority>0.8</priority></url>

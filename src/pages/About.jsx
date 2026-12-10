@@ -121,7 +121,7 @@ const About = () => {
         title="Custom Furniture Solutions in India | Smart Interior Design"
         description="DFurniture delivers Smart Interior Design & Custom Furniture Solutions in India. Create modern, elegant & functional spaces tailored to your lifestyle."
         keywords="Best Home Interior Design Company India, Smart Interior Design India, Customized Furniture Solutions India, Luxury Home Interiors India, Modern Furniture Solutions India, Residential & Commercial Interior Designers India, Space Saving Furniture India, Modular Interior Design India, Turnkey Interior Design Company India, Premium Furniture & Interior Solutions India"
-        url="https://www.dfurniture.in/about-us/ "
+        url="https://www.dfurniture.in/about-us/"
       />
       {/* Page Banner */}
       <section
