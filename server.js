@@ -26,16 +26,8 @@ app.use((req, res, next) => {
     .trim()
     .toLowerCase();
   const hostname = rawHost.replace(/:\d+$/, "");
-  const proto = (req.get("x-forwarded-proto") || req.protocol || "https")
-    .split(",")[0]
-    .trim()
-    .toLowerCase();
 
   if (hostname === BARE_HOST) {
-    return res.redirect(301, `https://${CANONICAL_HOST}${req.originalUrl}`);
-  }
-
-  if (hostname === CANONICAL_HOST && proto !== "https" && isProduction) {
     return res.redirect(301, `https://${CANONICAL_HOST}${req.originalUrl}`);
   }
 
