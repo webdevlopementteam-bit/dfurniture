@@ -23,7 +23,7 @@ const MasterBedroom = () => {
     <SEO
         title="Master Bedroom Interior Designers in Delhi | Dfurniture"
         description="Custom master bedroom interiors in Delhi – modern, contemporary & luxury designs with wardrobes and bed units. Free 3D design. Book consultation."
-        url="https://www.dfurniture.in/architectural-master-bedroom-interiors-in-delhi/"
+        url="https://www.dfurniture.in/architectural-master-bedroom-interiors-in-delhi"
       />
       {/* banner */}
       <section

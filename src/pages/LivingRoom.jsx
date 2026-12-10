@@ -24,7 +24,7 @@ const LivingRoom = () => {
         title="Living Room Interior Designers in Delhi | Dfurniture"
         description="Modern, classic & contemporary living room interior design in Delhi NCR. Custom furniture, TV units & false ceilings. Free 3D design."
         keywords="Living Room Interior Designs, Premium Living Room Interior Designs"
-        url="https://www.dfurniture.in/living-room/"
+        url="https://www.dfurniture.in/living-room"
       />
 
       {/* banner */}

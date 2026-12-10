@@ -105,7 +105,7 @@ const ModularKitchen = () => {
         title="Modular Kitchen Manufacturer in Delhi | Dfurniture"
         description="Factory-direct modular kitchen manufacturer in Delhi. L-shaped, U-shaped, parallel & island kitchens. Free site visit & 3D design. Get a quote."
         keywords="Modular Kitchen Manufacturer in Delhi, Modular Kitchen Interiors in Delhi"
-        url="https://www.dfurniture.in/modular-kitchen/"
+        url="https://www.dfurniture.in/modular-kitchen"
       />
       {/* banner */}
       <section

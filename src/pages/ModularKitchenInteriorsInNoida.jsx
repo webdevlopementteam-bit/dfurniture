@@ -54,7 +54,7 @@ const ModularKitchenInteriorsInNoida = () => {
         title="Modular Kitchen Interiors in Noida | Custom Designs by D Furniture"
         description="Modular kitchen interiors in Noida by D Furniture — custom designs, quality materials, factory-direct pricing. Free consultation, quick installation."
         keywords="Modular Kitchen Interiors in Noida"
-        url="https://www.dfurniture.in/modular-kitchen-interiors-in-noida/"
+        url="https://www.dfurniture.in/modular-kitchen-interiors-in-noida"
       />
 
       {/* category links */}

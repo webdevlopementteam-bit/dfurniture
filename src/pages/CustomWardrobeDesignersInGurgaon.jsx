@@ -61,7 +61,7 @@ const CustomWardrobeDesignersInGurgaon = () => {
         title="Custom Wardrobe Designer in Gurgaon - D Furniture"
         description="Custom wardrobe designer in Gurgaon by D Furniture — tailored designs, quality materials, factory-direct pricing. Book a free consultation today!"
         keywords="Custom Wardrobe Designer in Gurgaon"
-        url="https://www.dfurniture.in/custom-wardrobe-designer-in-gurgaon/"
+        url="https://www.dfurniture.in/custom-wardrobe-designer-in-gurgaon"
       />
 
       {/* banner */}

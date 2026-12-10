@@ -75,7 +75,7 @@ const Contact = () => {
         title="Contact Dfurniture | Free Home Interior Consultation"
         description="Get in touch with Dfurniture for modular kitchens, wardrobes & home interior design in Delhi NCR. Book a free consultation today."
         keywords="Contact Dfurniture, Home Interior Consultation Delhi"
-        url="https://www.dfurniture.in/contact-us/"
+        url="https://www.dfurniture.in/contact-us"
       />
       {/* Page Banner */}
       <section

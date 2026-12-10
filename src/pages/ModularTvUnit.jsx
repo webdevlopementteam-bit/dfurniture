@@ -15,7 +15,7 @@ const ModularTvUnit = () => {
         title="Modular TV Unit Designs & Manufacturer in Delhi | Dfurniture"
         description="Custom modular TV unit designs in Delhi NCR – wall-mounted, floating & full-wall entertainment units. Factory-made. Get a free quote."
         keywords="Custom TV Cabinet Designer in India"
-        url="https://www.dfurniture.in/modular-tv-unit/"
+        url="https://www.dfurniture.in/modular-tv-unit"
       />
 
       {/* banner */}

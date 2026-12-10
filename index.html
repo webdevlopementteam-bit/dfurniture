@@ -3,14 +3,25 @@
   <head>
     <meta charset="UTF-8" />
     <script>
-      if (window.location.hostname === "dfurniture.in") {
-        window.location.replace(
-          "https://www.dfurniture.in" +
-            window.location.pathname +
-            window.location.search +
-            window.location.hash,
-        );
-      }
+      (function () {
+        var hostname = window.location.hostname;
+        var pathname = window.location.pathname;
+        var cleanPath =
+          pathname.length > 1 ? pathname.replace(/\/+$/, "") || "/" : pathname;
+
+        if (hostname === "dfurniture.in" || pathname !== cleanPath) {
+          var targetOrigin =
+            hostname === "dfurniture.in"
+              ? "https://www.dfurniture.in"
+              : window.location.origin;
+          window.location.replace(
+            targetOrigin +
+              cleanPath +
+              window.location.search +
+              window.location.hash,
+          );
+        }
+      })();
     </script>
     <!-- Google tag (gtag.js) -->
     <script async src="https://www.googletagmanager.com/gtag/js?id=G-N2D7G9CV4D"></script>

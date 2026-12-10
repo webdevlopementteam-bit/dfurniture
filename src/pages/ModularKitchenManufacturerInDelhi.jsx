@@ -24,7 +24,7 @@ const ModularKitchenManufacturerInDelhi = () => {
         title="Modular Kitchen Manufacturer in Delhi | Custom Kitchen Design "
         description="DFurniture is a leading Modular Kitchen Manufacturer in Delhi offering smart, stylish & durable kitchen designs with customized solutions."
         keywords="Modular Kitchen Manufacturer in Delhi, Best Modular Kitchen Manufacturer Delhi, Modular Kitchen Delhi, Custom Modular Kitchen Delhi, Luxury Modular Kitchen Delhi, Modern Modular Kitchen Manufacturer Delhi, Modular Kitchen Designers Delhi, Modular Kitchen Interiors Delhi, Kitchen Furniture Manufacturer Delhi, Customized Kitchen Cabinets Delhi"
-        url="https://www.dfurniture.in/modular-kitchen-manufacturer-in-delhi/"
+        url="https://www.dfurniture.in/modular-kitchen-manufacturer-in-delhi"
       />
 
       {/* banner */}
@@ -78,7 +78,7 @@ const ModularKitchenManufacturerInDelhi = () => {
         </p>
         <p className="text-black/80 mt-5">
           Whether you live in a compact apartment or a spacious residence, our{" "}
-          <a href="https://www.dfurniture.in/modular-kitchen/" target="_blank">
+          <a href="https://www.dfurniture.in/modular-kitchen" target="_blank">
             <strong className="text-primary">Custom Modular Kitchens</strong>
           </a>{" "}
           are meticulously designed to optimize space, enhance usability, and

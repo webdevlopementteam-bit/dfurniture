@@ -201,7 +201,7 @@ export default function Blog() {
         title="Interior Design & Furniture Blog | Dfurniture"
         description="Read expert tips on modular kitchens, custom wardrobes, and home interior design from Dfurniture — Delhi NCR's trusted furniture manufacturer."
         keywords="Interior Design Blog, Modular Kitchen Tips, Custom Wardrobe Ideas"
-        url="https://www.dfurniture.in/blog/"
+        url="https://www.dfurniture.in/blog"
       />
       {/* <style>{`
         @import url('https://fonts.googleapis.com/css2?family=Lato:wght@400;700&family=Merriweather:wght@700;900&display=swap');

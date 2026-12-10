@@ -15,7 +15,7 @@ const PoojaRoomInteriorDesignerInDelhi = () => {
         title="Pooja Room Interior Designer in Delhi | Custom Mandir Design"
         description="Dfurniture offers Custom Pooja Room Interior Design in Delhi with elegant mandir designs, space-saving layouts & premium wooden finishes."
         keywords="pooja room interior designer in Delhi, custom mandir design Delhi, pooja room interiors Delhi, mandir interior designer Delhi, home mandir design Delhi, pooja unit designer Delhi, custom pooja room design Delhi, wooden mandir design Delhi, modern mandir design Delhi, pooja room furniture Delhi, luxury mandir interiors Delhi, designer pooja room in Delhi NCR, home temple interior design Delhi"
-        url="https://www.dfurniture.in/pooja-room-interior-designer-in-delhi/"
+        url="https://www.dfurniture.in/pooja-room-interior-designer-in-delhi"
       />
 
       {/* banner */}
@@ -177,7 +177,7 @@ const PoojaRoomInteriorDesignerInDelhi = () => {
          A beautifully designed pooja room creates the perfect balance of devotion, comfort, and style inside your home. Whether you are planning interiors for a new home or upgrading your current space, DFurniture helps you create a personalized mandir that reflects your style and spiritual values.
         </p>
          <p className="text-black/80 mt-1">
-        Create a divine corner with a trusted Pooja Room Interior Designer in Delhi, Custom Mandir Design specialist. <a href="https://www.dfurniture.in/contact-us/" target="_blank" className="text-primary"><strong>Contact DFurniture</strong></a> today for a free consultation and bring your dream pooja room to life.
+        Create a divine corner with a trusted Pooja Room Interior Designer in Delhi, Custom Mandir Design specialist. <a href="https://www.dfurniture.in/contact-us" target="_blank" className="text-primary"><strong>Contact DFurniture</strong></a> today for a free consultation and bring your dream pooja room to life.
         </p>
       </section>
     </>

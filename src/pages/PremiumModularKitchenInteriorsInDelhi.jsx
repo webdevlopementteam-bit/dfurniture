@@ -24,7 +24,7 @@ const PremiumModularKitchenInteriorsInDelhi = () => {
         title="Premium Modular Kitchen Interiors in Delhi, India "
         description="Get premium modular kitchen interiors in Delhi, India with luxury designs, smart storage, modern layouts, and high-quality finishes for your home."
         keywords="Modular Kitchen Manufacturer in Delhi, Best Modular Kitchen Manufacturer Delhi, Modular Kitchen Delhi, Custom Modular Kitchen Delhi, Luxury Modular Kitchen Delhi, Modern Modular Kitchen Manufacturer Delhi, Modular Kitchen Designers Delhi, Modular Kitchen Interiors Delhi, Kitchen Furniture Manufacturer Delhi, Customized Kitchen Cabinets Delhi"
-        url="https://www.dfurniture.in/premium-modular-kitchen-interiors-in-delhi/"
+        url="https://www.dfurniture.in/premium-modular-kitchen-interiors-in-delhi"
       />
 
       {/* banner */}

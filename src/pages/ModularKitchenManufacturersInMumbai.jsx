@@ -54,7 +54,7 @@ const ModularKitchenManufacturersInMumbai = () => {
         title="Modular Kitchen Manufacturers in Mumbai - D Furniture"
         description="D Furniture - trusted modular kitchen manufacturers in Mumbai. Custom designs, quality materials, factory-direct pricing. Book a free consultation today!"
         keywords="Modular Kitchen manufacturers in Mumbai"
-        url="https://www.dfurniture.in/modular-kitchen-manufacturers-in-mumbai/"
+        url="https://www.dfurniture.in/modular-kitchen-manufacturers-in-mumbai"
       />
 
       {/* category links */}

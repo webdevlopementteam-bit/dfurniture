@@ -53,7 +53,7 @@ const HomeFurnitureManufacturerInMumbai = () => {
         title="Best Home Furniture Manufacturer in Mumbai | D Furniture"
         description="Searching for the best home furniture manufacturer in Mumbai? D Furniture builds custom wooden, modular & office furniture with honest, factory-direct pricing."
         keywords="Home furniture manufacturer in Mumbai"
-        url="https://www.dfurniture.in/home-furniture-manufacturer-in-mumbai/"
+        url="https://www.dfurniture.in/home-furniture-manufacturer-in-mumbai"
       />
 
       {/* category links */}

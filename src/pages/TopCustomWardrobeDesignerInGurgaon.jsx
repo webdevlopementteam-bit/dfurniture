@@ -224,7 +224,7 @@ const TopCustomWardrobeDesignerInGurgaon = () => {
           personalized wardrobe interiors designed around your space and
           lifestyle.
           <a
-            href="https://www.dfurniture.in/contact-us/"
+            href="https://www.dfurniture.in/contact-us"
             className="text-primary font-semibold"
             target="_blank"
           >

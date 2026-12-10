@@ -15,7 +15,7 @@ const StudyRoomInteriorDesignerInDelhi = () => {
         title="Best Study Room Interior Designer in Delhi, India "
         description="Hire DFurniture for Study Room Interior Designer in Delhi. We create custom, space-saving study rooms with smart storage, ergonomic layouts & modern style."
         keywords="Best Study Room Interior Designer in Delhi, Study Room Interior Designer in Delhi,  Study Room Design in Delhi, Home Study Room Interior Designer Delhi, Custom Study Room Furniture Delhi, Modern Study Room Interiors Delhi, Study Room Designer in Delhi, Luxury Study Room Interior Design Delhi, Study Table and Storage Design Delhi"
-        url="https://www.dfurniture.in/study-room-interior-designer-in-delhi/"
+        url="https://www.dfurniture.in/study-room-interior-designer-in-delhi"
       />
 
       {/* banner */}

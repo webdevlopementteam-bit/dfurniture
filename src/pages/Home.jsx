@@ -76,13 +76,13 @@ const serviceAreas = [
     city: "Gurgaon",
     image: wardrobe,
     description: "Custom wardrobes and storage designed for homes across Gurgaon.",
-    link: "https://www.dfurniture.in/custom-wardrobe-designer-in-gurgaon/",
+    link: "https://www.dfurniture.in/custom-wardrobe-designer-in-gurgaon",
   },
   {
     city: "Noida",
     image: kitchen,
     description: "Modular kitchens designed around the way you cook and live in Noida.",
-    link: "https://www.dfurniture.in/modular-kitchen-interiors-in-noida/",
+    link: "https://www.dfurniture.in/modular-kitchen-interiors-in-noida",
   },
   {
     city: "Mumbai",

@@ -15,7 +15,7 @@ const CustomWardrobeDesignersInDelhi = () => {
         title="Custom Wardrobe Designers in Delhi | Luxury Wardrobes"
         description="Dfurniture offers custom wardrobe designers in Delhi for luxury modular wardrobes, smart storage solutions, and modern home interiors."
         keywords="Custom Wardrobe Designers in Delhi, Luxury Wardrobes in Delhi, Best Custom Wardrobe Designers in Delhi, Modular Wardrobe Designers in Delhi, Premium Wardrobe Interiors in Delhi, Sliding Wardrobe Design in Delhi, Bespoke Luxury Wardrobes Delhi, Wardrobe Interior Designers in Delhi"
-        url="https://www.dfurniture.in/custom-wardrobe-designers-in-delhi/"
+        url="https://www.dfurniture.in/custom-wardrobe-designers-in-delhi"
       />
 
       {/* banner */}
@@ -210,7 +210,7 @@ const CustomWardrobeDesignersInDelhi = () => {
         <p className="text-black/80 mt-3 text-sm sm:text-base">
           Create a wardrobe that reflects your style and fits your everyday needs perfectly. From elegant luxury wardrobes to smart modular storage solutions, Dfurniture helps homeowners across Delhi design beautiful and functional wardrobe interiors with complete customization.
         </p>
-       <a href="https://www.dfurniture.in/contact-us/" className="font-bold text-primary" target="_blank">Book Your Custom Wardrobe Design Consultation Today </a> 
+       <a href="https://www.dfurniture.in/contact-us" className="font-bold text-primary" target="_blank">Book Your Custom Wardrobe Design Consultation Today </a> 
       </section>
     </>
   );

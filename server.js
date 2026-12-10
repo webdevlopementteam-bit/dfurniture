@@ -27,8 +27,23 @@ app.use((req, res, next) => {
     .toLowerCase();
   const hostname = rawHost.replace(/:\d+$/, "");
 
+  const queryIndex = req.originalUrl.indexOf("?");
+  const pathname =
+    queryIndex === -1 ? req.originalUrl : req.originalUrl.slice(0, queryIndex);
+  const search = queryIndex === -1 ? "" : req.originalUrl.slice(queryIndex);
+  const cleanPath =
+    pathname.length > 1 ? pathname.replace(/\/+$/, "") || "/" : pathname;
+
   if (hostname === BARE_HOST) {
-    return res.redirect(301, `https://${CANONICAL_HOST}${req.originalUrl}`);
+    return res.redirect(301, `https://${CANONICAL_HOST}${cleanPath}${search}`);
+  }
+
+  if ((req.method === "GET" || req.method === "HEAD") && pathname !== cleanPath) {
+    const target =
+      hostname === CANONICAL_HOST
+        ? `https://${CANONICAL_HOST}${cleanPath}${search}`
+        : `${cleanPath}${search}`;
+    return res.redirect(301, target);
   }
 
   next();

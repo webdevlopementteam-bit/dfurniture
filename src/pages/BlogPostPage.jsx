@@ -5286,7 +5286,7 @@ function ModularKitchenInteriorsPost() {
       <h4>What Are the Benefits of a Modular Kitchen for Your Delhi Home?</h4>
 
       <p>
-        A <strong><a href="https://www.dfurniture.in/modular-kitchen/" className="text-primary" target="_blank">modular kitchen for your Delhi home</a></strong> is one of the
+        A <strong><a href="https://www.dfurniture.in/modular-kitchen" className="text-primary" target="_blank">modular kitchen for your Delhi home</a></strong> is one of the
         smartest investments you can make. Here's why:
       </p>
 

@@ -14,7 +14,7 @@ const Wardrobe = () => {
       <SEO
         title="Modular Wardrobe Manufacturer in Delhi | Dfurniture"
         description="Custom modular wardrobes in Delhi – swing, sliding & walk-in designs. Factory-made, space-saving storage. Free site visit & 3D design."
-        url="https://www.dfurniture.in/wardrobe/"
+        url="https://www.dfurniture.in/wardrobe"
       />
 
       {/* banner */}

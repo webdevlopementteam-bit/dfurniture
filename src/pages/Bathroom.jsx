@@ -14,7 +14,7 @@ const Bathroom = () => {
       <SEO
         title="Bathroom Interior Designers in Delhi | Dfurniture"
         description="Modern, luxury & small bathroom interior design in Delhi NCR. Smart layouts, premium fittings & storage. Free consultation."
-        url="https://www.dfurniture.in/bathroom/"
+        url="https://www.dfurniture.in/bathroom"
       />
 
       {/* banner */}

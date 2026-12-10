@@ -15,7 +15,7 @@ const KidsBedroomDesignerCompanyInDelhi = () => {
         title="Kids Bedroom Designer Company in Delhi | Dfurniture  "
         description="Dfurniture offers kids bedroom interior design in Delhi with creative, safe, and functional spaces, including custom furniture and modern themes."
         keywords="kids bedroom designer company in Delhi, kids bedroom interior designers Delhi, kids room interior design Delhi, children bedroom designer Delhi, kids bedroom interiors in Delhi, best kids bedroom designer Delhi, kids room furniture Delhi, custom kids bedroom interiors Delhi, modern kids bedroom design Delhi, kids bedroom renovation Delhi "
-        url="https://www.dfurniture.in/kids-bedroom-designer-company-in-delhi/"
+        url="https://www.dfurniture.in/kids-bedroom-designer-company-in-delhi"
       />
 
       {/* banner */}
