@@ -121,6 +121,10 @@ const sections = [
     title: "Blog Pages",
     links: [
       {
+        name: "Small Modular Kitchen Designs",
+        path: "/blog/small-modular-kitchen-designs",
+      },
+      {
         name: "Top Modular Kitchen Interiors In Noida",
         path: "/blog/top-modular-kitchen-interiors-in-noida-for-modern-elegant-homes",
       },

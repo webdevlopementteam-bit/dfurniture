@@ -10,10 +10,23 @@ import blog7 from "../assets/blog/blog3_2.avif";
 import blog9 from "../assets/blog/modularkitchen.png";
 import blog10 from "../assets/home/livingroom.webp";
 import blog11 from "../assets/modular-kitchen/banner.webp";
+import blog12 from "../assets/blog/small-modular-kitchen-designs.webp";
 import blogHero from "../assets/blog/banner.jpg";
 import { FaAngleRight, FaHome } from "react-icons/fa";
 
 const BLOGS = [
+  {
+    slug: "small-modular-kitchen-designs",
+    category: "Blog",
+    title: "Small Modular Kitchen Designs That Make the Most of Limited Space",
+    excerpt:
+      "Explore practical small modular kitchen designs for Indian apartments. Get space saving kitchen ideas and small kitchen storage ideas from Dfurniture.",
+    image: blog12,
+    author: "Dfurniture",
+    authorAvatar:
+      "https://secure.gravatar.com/avatar/74c53b21cba283f6b6213d31c97a0eea618a47d469e8a57b6c985892bb2e0c58?s=50&d=mm&r=g",
+    date: "December 11, 2026",
+  },
   {
     slug: "top-modular-kitchen-interiors-in-noida-for-modern-elegant-homes",
     category: "Blog",
